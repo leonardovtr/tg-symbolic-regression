@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the associated manuscript."
+title: "Computational material for physics-informed symbolic regression of alkali-borate glass-transition temperatures"
+type: software
+authors:
+  - family-names: Vitoria
+    given-names: Leonardo dos Santos
+  - family-names: Nascimento
+    given-names: Marcio Luis Ferreira
+  - family-names: Lalic
+    given-names: Susana de Souza
+  - family-names: Cassar
+    given-names: Daniel Roberto
+repository-code: "https://github.com/leonardovtr/tg-symbolic-regression"
+date-released: 2026-08-14
+identifiers:
+  - type: doi
+    value: "10.48550/arXiv.2608.14853"
+    description: "arXiv DOI"
+  - type: url
+    value: "https://arxiv.org/abs/2608.14853"
+    description: "Preprint"
+preferred-citation:
+  type: article
+  title: "Physics-Informed Symbolic Regression for Predicting the Glass Transition Temperature of Alkali Borate Glasses"
+  authors:
+    - family-names: Vitoria
+      given-names: Leonardo dos Santos
+    - family-names: Nascimento
+      given-names: Marcio Luis Ferreira
+    - family-names: Lalic
+      given-names: Susana de Souza
+    - family-names: Cassar
+      given-names: Daniel Roberto
+  year: 2026
+  doi: "10.48550/arXiv.2608.14853"
+  url: "https://arxiv.org/abs/2608.14853"
